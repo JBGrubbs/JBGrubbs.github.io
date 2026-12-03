@@ -1,9 +1,9 @@
 ---
 title: 'Betting on more than the game: Elevated cannabis use disorder risk among Americans wagering on sports'
 authors:
-  - 'F. A. Nieblas'
-  - 'K. A. Valle Frias'
-  - 'A. J. Connolly'
+  - 'Frankie A. Nieblas'
+  - 'Karen A. Valle Frias'
+  - 'Alexander J. Connolly'
   - 'me'
   - 'Shane W. Kraus'
 date: '2027-01-01'

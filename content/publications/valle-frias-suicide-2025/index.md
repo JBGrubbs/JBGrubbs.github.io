@@ -1,7 +1,7 @@
 ---
 title: 'Suicide Attempt History in Veterans Receiving Treatment for Gambling Disorder: Demographic and Psychiatric Associates'
 authors:
-  - 'Karen A Valle Frias'
+  - 'Karen A. Valle Frias'
   - 'me'
   - 'Heather Chapman'
   - 'Shane W Kraus'

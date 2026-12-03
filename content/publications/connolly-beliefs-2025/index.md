@@ -2,7 +2,7 @@
 title: 'Beliefs, behaviors, and bets: impulsivity in veterans receiving inpatient treatment for gambling disorder'
 authors:
   - 'Alexander J. Connolly'
-  - 'Frank Nieblas'
+  - 'Frankie A. Nieblas'
   - 'Heather Chapman'
   - 'Shane W. Kraus'
   - 'me'
